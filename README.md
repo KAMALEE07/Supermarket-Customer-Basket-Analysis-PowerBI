@@ -1,6 +1,5 @@
 # Supermarket-Customer-Basket-Analysis-PowerBI
 Supermarket Customer Basket Analysis and Purchase Behaviour Insights using Power BI
-# Supermarket Customer Basket Analysis & Purchase Behaviour Insights
 
 ## Project Overview
 This project focuses on analyzing supermarket retail transaction data using Microsoft Power BI to understand customer purchasing behaviour, product preferences, and purchasing patterns. The interactive dashboard presents meaningful insights from retail transaction data to support better business decisions.
