@@ -1,0 +1,19 @@
+## Project Overview
+
+This project analyzes supermarket customer purchase behaviour using Power BI. It explores transaction data to identify frequently purchased products, customer buying patterns, and product combinations.
+
+## Objectives
+- Analyze customer purchasing behaviour.
+- Identify frequently purchased products.
+- Understand product combinations and basket patterns.
+- Generate useful business insights from retail transaction data.
+
+## Tools Used
+- Power BI
+- Power Query
+- DAX
+- CSV Dataset
+
+## Project Files
+- `Supermarket_Customer_Basket_Analysis.pbix` – Interactive Power BI dashboard.
+- `retail_pos.csv` – Retail transaction dataset.
